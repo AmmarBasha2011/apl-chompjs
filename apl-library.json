@@ -1,0 +1,20 @@
+{
+  "name": "chompjs",
+  "package": "chompjs",
+  "version": "1.0.0",
+  "title": "مكتبة chompjs — مكتبة chompjs للغة APL للغة APL",
+  "description": "مكتبة chompjs للغة APL. كلمات عربية للغة APL تلف حزمة chompjs.",
+  "entry": "chompjs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chompjs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chompjs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chompjs"
+}
